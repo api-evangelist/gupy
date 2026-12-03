@@ -64,5 +64,168 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gupy is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/gupy
+Gupy provides an AI‑powered HR platform that automates recruitment, selection, onboarding, training and performance management. It offers WhatsApp‑based hiring, AI agents for candidate triage, talent analytics, diversity modules, and integrates with payroll systems, serving thousands of Brazilian companies.
+
+**Areas:** Company
+
+## Gupy on APIs.io
+
+Everything profiled for Gupy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gupy/](https://apis.io/providers/gupy/)** — or go straight to one of the APIs or properties below.
+
+### APIs (37)
+
+- [Gupy Applications API](https://apis.io/apis/gupy/gupy-applications-api/) — The Applications API from Gupy, for applications.
+- [Gupy Area API](https://apis.io/apis/gupy/gupy-area-api/) — The Area API from Gupy, for area.
+- [Gupy Benefits API](https://apis.io/apis/gupy/gupy-benefits-api/) — Pre-employee benefits.
+- [Gupy Company Branches API](https://apis.io/apis/gupy/gupy-company-branches-api/) — The Company Branches API from Gupy, for company branches.
+- [Gupy Company Career Pages API](https://apis.io/apis/gupy/gupy-company-career-pages-api/) — The Company Career Pages API from Gupy, for company career pages.
+- [Gupy Company Departments API](https://apis.io/apis/gupy/gupy-company-departments-api/) — The Company Departments API from Gupy, for company departments.
+- [Gupy Company Employee API](https://apis.io/apis/gupy/gupy-company-employee-api/) — The Company Employee API from Gupy, for company employee.
+- [Gupy Company Users API](https://apis.io/apis/gupy/gupy-company-users-api/) — The Company Users API from Gupy, for company users.
+- [Gupy Contents API](https://apis.io/apis/gupy/gupy-contents-api/) — The Contents API from Gupy, for contents.
+- [Gupy Contracts API](https://apis.io/apis/gupy/gupy-contracts-api/) — Admission contracts.
+- [Gupy Cost Center API](https://apis.io/apis/gupy/gupy-cost-center-api/) — The Cost Center API from Gupy, for cost center.
+- [Gupy Department API](https://apis.io/apis/gupy/gupy-department-api/) — The Department API from Gupy, for department.
+- [Gupy E-mail templates API](https://apis.io/apis/gupy/gupy-e-mail-templates-api/) — The E-mail templates API from Gupy, for e-mail templates.
+- [Gupy Employees API](https://apis.io/apis/gupy/gupy-employees-api/) — The employees API from Gupy, for employees.
+- [Gupy Groups API](https://apis.io/apis/gupy/gupy-groups-api/) — The groups API from Gupy, for groups.
+- [Gupy Grupo API](https://apis.io/apis/gupy/gupy-grupo-api/) — The Grupo API from Gupy, for grupo.
+- [Gupy Instruments API](https://apis.io/apis/gupy/gupy-instruments-api/) — The Instruments API from Gupy, for instruments.
+- [Gupy Job Custom Fields API](https://apis.io/apis/gupy/gupy-job-custom-fields-api/) — The Job Custom Fields API from Gupy, for job custom fields.
+- [Gupy Job Offers API](https://apis.io/apis/gupy/gupy-job-offers-api/) — The Job Offers API from Gupy, for job offers.
+- [Gupy Job Roles API](https://apis.io/apis/gupy/gupy-job-roles-api/) — The Job Roles API from Gupy, for job roles.
+- [Gupy Job Templates API](https://apis.io/apis/gupy/gupy-job-templates-api/) — The Job Templates API from Gupy, for job templates.
+- [Gupy Jobs API](https://apis.io/apis/gupy/gupy-jobs-api/) — The Jobs API from Gupy, for jobs.
+- [Gupy Operation Unit API](https://apis.io/apis/gupy/gupy-operation-unit-api/) — The Operation Unit API from Gupy, for operation unit.
+- [Gupy Pathways API](https://apis.io/apis/gupy/gupy-pathways-api/) — The Pathways API from Gupy, for pathways.
+- [Gupy Position API](https://apis.io/apis/gupy/gupy-position-api/) — The Position API from Gupy, for position.
+- [Gupy Positions API](https://apis.io/apis/gupy/gupy-positions-api/) — Pre-employee position data.
+- [Gupy Post Hiring API](https://apis.io/apis/gupy/gupy-post-hiring-api/) — The Post Hiring API from Gupy, for post hiring.
+- [Gupy Pre Employees API](https://apis.io/apis/gupy/gupy-preemployees-api/) — Pre-employees in the admission process.
+- [Gupy Role API](https://apis.io/apis/gupy/gupy-role-api/) — The Role API from Gupy, for role.
+- [Gupy Score API](https://apis.io/apis/gupy/gupy-score-api/) — The Score API from Gupy, for score.
+- [Gupy Settings API](https://apis.io/apis/gupy/gupy-settings-api/) — The Settings API from Gupy, for settings.
+- [Gupy Talent Recommendations API](https://apis.io/apis/gupy/gupy-talent-recommendations-api/) — The Talent Recommendations API from Gupy, for talent recommendations.
+- [Gupy Tokens API](https://apis.io/apis/gupy/gupy-tokens-api/) — Authentication tokens.
+- [Gupy Usuário API](https://apis.io/apis/gupy/gupy-usuario-api/) — The Usuário API from Gupy, for usuário.
+- [Gupy Webhook Configurations API](https://apis.io/apis/gupy/gupy-webhook-configurations-api/) — The Webhook Configurations API from Gupy, for webhook configurations.
+- [Gupy Workflow Steps API](https://apis.io/apis/gupy/gupy-workflowsteps-api/) — Steps of the admission workflow.
+- [Gupy Custom Fields API](https://apis.io/apis/gupy/gupy-custom-fields-api/) — Custom fields of the admission form.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Gupy Agentic Access](https://apis.io/agentic-access/gupy/gupy-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [applicationResponse](https://apis.io/schemas/gupy/gupy-application-response/)
+- [branch](https://apis.io/schemas/gupy/gupy-branch/)
+- [job](https://apis.io/schemas/gupy/gupy-job/)
+- [jobOffer](https://apis.io/schemas/gupy/gupy-job-offer/)
+- [jobPostRequest](https://apis.io/schemas/gupy/gupy-job-post-request/)
+- [jobPutRequest](https://apis.io/schemas/gupy/gupy-job-put-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gupy Context](https://apis.io/jsonld/gupy/gupy-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gupy API Rules](https://apis.io/rules/gupy/gupy-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Gupy Authentication](https://apis.io/security/gupy/gupy-authentication/)
+- [Gupy Domain Security](https://apis.io/security/gupy/gupy-domain-security/)
+- [Gupy Vulnerability Disclosure](https://apis.io/security/gupy/gupy-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Gupy Rate Limits](https://apis.io/rate-limits/gupy/gupy-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.gupy.io)
+- [Documentation](https://developers.gupy.io/)
+- [API reference](https://developers.gupy.io/reference/introduction)
+- [Changelog](https://developers.gupy.io/changelog)
+- [Blog](https://www.gupy.io/blog)
+- [Terms of service](https://www.gupy.io/en/termos-de-uso-recrutamento-e-selecao-empresas)
+
+## API Evangelist rating
+
+**Kin Score 50.8** — developing · rubric 0.30.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 67.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 41.0 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 19.1 |
+
+**Agent readiness 39.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gupy/](https://apis.io/providers/gupy/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Gupy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gupy/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
